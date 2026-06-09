@@ -1,0 +1,11 @@
+Feature,Coefficient
+Children discharged from HHS Care,-0.8905393135685986
+hhs_lag_1,-0.3710967559366627
+Children in CBP custody,-0.167828745323647
+hhs_lag_7,-0.0020693728988302787
+rolling_7,0.03944077423205305
+Children transferred out of CBP custody,0.22713252126151043
+Children apprehended and placed in CBP custody*,0.36087941492670705
+month,0.6540986908262153
+hhs_lag_30,0.7082955112488859
+rolling_30,2.8464577633450694
